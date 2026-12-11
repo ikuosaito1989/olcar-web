@@ -158,6 +158,10 @@ if (!route.params.makerId) {
 
 <template>
   <section>
+    <div class="tw:mx-4 tw:mt-4 tw:rounded tw:border tw:border-amber-300 tw:bg-amber-50 tw:p-4 tw:text-amber-950">
+      <p class="tw:font-bold">サービス終了のお知らせ</p>
+      <p>いつもご利用いただきありがとうございます。本サービスは2026年12月31日をもちまして終了いたします。</p>
+    </div>
     <Trending></Trending>
     <SearchConditions class="tw:mx-4 tw:mt-4" :conditions="searchConditions"></SearchConditions>
     <div v-if="makerName" class="tw:px-4 tw:pt-4 tw:text-xl tw:font-bold">
