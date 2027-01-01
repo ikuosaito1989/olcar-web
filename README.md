@@ -1,5 +1,16 @@
 # olcar
 
+**2026年12月31日 サービス終了。** 現行のコンテナは終了案内と既存ロゴだけを配信します。旧Nuxtアプリ、APIプロキシ、サイトマップ、画像プロキシ、管理画面は起動も配信もしません。旧ソースは履歴として保存します。
+
+```sh
+node --test shutdown/server.test.mjs
+node shutdown/server.mjs
+```
+
+Cloud Run向けDockerfileは上記の終了専用サーバーだけを含みます。従来のデータやストレージは削除していません。
+
+## 旧サービスの開発資料（履歴）
+
 ## Setup
 
 Make sure to install the dependencies:
